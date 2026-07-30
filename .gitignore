@@ -1,0 +1,22 @@
+# Kutubxonalar
+node_modules/
+
+# Build natijasi
+dist/
+
+# Maxfiy ma'lumotlar (BOT_TOKEN, MONGO_URI va h.k.)
+.env
+.env.local
+.env.*.local
+
+# IDE / editor sozlamalari
+.vscode/
+.idea/
+
+# Log fayllar
+npm-debug.log*
+*.log
+
+# OS fayllari
+.DS_Store
+Thumbs.db
